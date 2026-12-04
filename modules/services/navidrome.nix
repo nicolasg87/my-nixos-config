@@ -20,7 +20,7 @@
 
       # Plugin apple-music (metadados do iTunes/Apple Music): compilado pelo
       # nixpkgs e embutido no store; nada de baixar/copiar arquivo manual.
-      plugins = [ pkgs.navidromePlugins.apple-music ];
+      withPlugins = p: [ p.apple-music ];
 
       settings = {
         Address = "0.0.0.0"; # LAN, como o compose publicando 4533.
@@ -43,8 +43,8 @@
           Count = 3;
         };
 
-        # ID do plugin vem do nome do .ndp: apple-music-plugin.
-        Agents = "apple-music-plugin,lastfm,deezer,listenbrainz";
+        # ID do plugin vem do nome do .ndp: apple-music.
+        Agents = "apple-music,deezer,listenbrainz";
 
         LastFM = {
           Language = "pt,en";
@@ -54,10 +54,8 @@
 
         Deezer.Language = "pt-br,en";
 
-        Scanner = {
-          ArtistArtPriority = "artist.*, album/artist.*, external";
-          SubsonicArtistParticipations = true;
-        };
+        ArtistArtPriority = "artist.*, album/artist.*, external";
+        Subsonic.ArtistParticipations = true;
 
         PID = {
           Track = "musicbrainz_trackid|albumid,discnumber,tracknumber,title";
