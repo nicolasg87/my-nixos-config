@@ -2,7 +2,7 @@
   description = "Configuração NixOS da lilith (dendritic)";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
     nixos-hardware.url = "github:nixos/nixos-hardware/master";
 
@@ -23,7 +23,7 @@
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
     home-manager = {
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     firefox-addons = {
@@ -32,7 +32,7 @@
     };
     noctalia.url = "github:noctalia-dev/noctalia/v5.6.0";
     mangowm = {
-      url = "github:mangowm/mango/0.19.0";
+      url = "github:mangowm/mango/0.19.9";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
     umbriel.url = "github:noctalia-dev/umbriel/cachix";
