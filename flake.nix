@@ -30,12 +30,12 @@
       url = "gitlab:rycee/nur-expressions?dir=pkgs/firefox-addons";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    noctalia.url = "github:noctalia-dev/noctalia/v5.6.0";
+    noctalia.url = "github:noctalia-dev/noctalia/v5.7.0";
     mangowm = {
-      url = "github:mangowm/mango/0.19.9";
+      url = "github:mangowm/mango/0.19.13";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
-    umbriel.url = "github:noctalia-dev/umbriel/cachix";
+    umbriel.url = "github:noctalia-dev/umbriel/v1.0.0";
   };
 
   outputs = inputs:
