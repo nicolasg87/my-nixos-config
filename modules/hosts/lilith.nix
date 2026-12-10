@@ -33,8 +33,8 @@
       inputs.self.modules.nixos."apps/browsers/vivaldi"
 
       # Fase 4 — aspectos de desktop/ (só os enable = true)
-      inputs.self.modules.nixos."desktop/mango"
-      #inputs.self.modules.nixos."desktop/umbriel"
+      #inputs.self.modules.nixos."desktop/mango"
+      inputs.self.modules.nixos."desktop/umbriel"
       inputs.self.modules.nixos."desktop/noctalia"
 
       # Fase 5 — aspectos de services/, network/, virtualization/ (só os enable = true)
@@ -162,6 +162,7 @@
             inputs.self.modules.homeManager."apps/general"
             inputs.self.modules.homeManager."apps/browsers/firefox"
 	    inputs.self.modules.homeManager."apps/browsers/vivaldi"
+	    inputs.self.modules.homeManager."desktop/umbriel"
           ];
         };
       }
