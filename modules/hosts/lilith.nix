@@ -21,6 +21,7 @@
       inputs.self.modules.nixos."system/disk-health"
       inputs.self.modules.nixos."system/fonts"
       inputs.self.modules.nixos."system/nix-ld"
+      inputs.self.modules.nixos."system/appimage"
       inputs.self.modules.nixos."system/devenv"
       inputs.self.modules.nixos."system/nh"
 
